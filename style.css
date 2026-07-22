@@ -1,0 +1,178 @@
+:root {
+    --primary-color: #16a34a; /* Xanh lá đồng nhất */
+    --bg-color: #f8fafc;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #1e293b;
+}
+
+.card {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.hero-header {
+    background-color: var(--primary-color);
+    color: white;
+    border-radius: 16px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+.highlight {
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.highlight-red {
+    color: #b91c1c;
+    font-weight: bold;
+    background-color: #fee2e2;
+    padding: 0 4px;
+    border-radius: 4px;
+}
+
+.product-link {
+    color: #15803d;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.product-link:hover {
+    color: #166534;
+    text-decoration: underline;
+}
+
+.company-link {
+    color: #475569;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-decoration: underline dashed #cbd5e1;
+    text-underline-offset: 4px;
+}
+
+.company-link:hover {
+    color: var(--primary-color);
+    background-color: #f0fdf4;
+    border-radius: 4px;
+}
+
+.quick-filter {
+    cursor: pointer;
+    text-decoration: underline dashed #cbd5e1;
+    text-underline-offset: 4px;
+    transition: all 0.2s;
+}
+
+.quick-filter:hover {
+    background-color: #f0fdf4;
+    color: #16a34a;
+    border-radius: 4px;
+}
+
+.modal-header {
+    border-radius: 16px 16px 0 0;
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.modal-content {
+    border-radius: 16px;
+    border: none;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.table-details th {
+    color: #64748b;
+    font-weight: 600;
+    width: 35%;
+}
+
+.table-details td {
+    font-weight: 500;
+}
+
+.company-box {
+    background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+    border: 1px solid #e2e8f0;
+}
+
+.search-box-wrapper {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 16px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    margin-bottom: 2rem;
+}
+
+/* Ẩn thanh tìm kiếm mặc định bị dư của DataTables */
+.dataTables_filter {
+    display: none !important;
+}
+
+/* Tô nền nổi bật cho thanh thông tin bản ghi phía trên bảng */
+.table-info-bar {
+    background-color: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+/* Khắc phục hoàn toàn lỗi mũi tên đè lên chữ số ở khung chọn số dòng */
+.dataTables_length label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    white-space: nowrap;
+    font-weight: 600;
+    color: #475569;
+}
+
+.dataTables_length select.form-select {
+    width: auto !important;
+    display: inline-block;
+    padding: 0.375rem 2.25rem 0.375rem 0.75rem; /* Căn chỉnh khoảng trống cho mũi tên Bootstrap */
+    font-size: 0.9rem;
+    font-weight: 600;
+    line-height: 1.5;
+    color: #212529;
+    background-color: #fff;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23343a40' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 0.75rem center;
+    background-size: 16px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    appearance: none;
+}
+
+/* Tùy chỉnh thanh phân trang chuẩn phong cách hiện đại */
+.dataTables_paginate .pagination {
+    margin: 0;
+    gap: 2px;
+}
+
+.dataTables_paginate .page-item .page-link {
+    border-radius: 6px;
+    color: #16a34a;
+    border: 1px solid #e2e8f0;
+    font-weight: 600;
+    padding: 6px 12px;
+}
+
+.dataTables_paginate .page-item.active .page-link {
+    background-color: #16a34a;
+    border-color: #16a34a;
+    color: white;
+}
+
+.dataTables_paginate .page-item.disabled .page-link {
+    color: #94a3b8;
+    background-color: #f8fafc;
+}
